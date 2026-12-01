@@ -1,0 +1,18 @@
+[project]
+name = "py-schwarz-proxy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+  { name = "grinnds", email = "40234162+grinnds@users.noreply.github.com" },
+]
+requires-python = ">=3.13"
+dependencies = [
+    "deep-translator>=1.11.4",
+    "githubkit>=0.17.1",
+    "niquests>=3.21.3",
+    "opencv-python-headless>=5.0.0.93",
+    "pillow>=11.0.0",
+    "pydantic>=2.14.3",
+    "python-dotenv>=1.2.4",
+]
